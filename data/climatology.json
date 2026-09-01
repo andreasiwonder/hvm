@@ -10,7 +10,7 @@
    2025
   ],
   "hours": 87672,
-  "generated": "2026-08-01",
+  "generated": "2026-09-01",
   "source": "Open-Meteo ERA5 reanalysis archive (CC BY 4.0)",
   "speedBins": [
    "0–4 kn",
@@ -1536,7 +1536,7 @@
    "month": 4,
    "meanWindKn": 7.4,
    "sailablePct": 86.2,
-   "primePct": 45.3,
+   "primePct": 45.2,
    "calmPct": 15.1,
    "strongPct": 0
   },
@@ -1560,14 +1560,14 @@
    "month": 7,
    "meanWindKn": 6.7,
    "sailablePct": 81.2,
-   "primePct": 40.4,
+   "primePct": 40.5,
    "calmPct": 22,
    "strongPct": 0
   },
   {
    "month": 8,
    "meanWindKn": 6.4,
-   "sailablePct": 81.7,
+   "sailablePct": 81.6,
    "primePct": 34,
    "calmPct": 21.7,
    "strongPct": 0
@@ -1600,7 +1600,7 @@
    "month": 12,
    "meanWindKn": 7.9,
    "sailablePct": 87.6,
-   "primePct": 44.8,
+   "primePct": 44.9,
    "calmPct": 13.4,
    "strongPct": 0
   }
